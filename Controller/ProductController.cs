@@ -21,7 +21,7 @@ namespace CsvImportDemo.Controllers
             var file = request.file;
             if (file == null || file.Length == 0)
                 return BadRequest(new { error = "No file uploaded." });
-            
+
             var (success, errors) = await _service.ImportProductsAsync(file);
             if (!success)
                 return BadRequest(new { errors });

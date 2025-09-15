@@ -168,3 +168,4 @@ C:\Work\GithubCopilot-Training\CsvImportDemo\obj\Debug\net8.0\CsvImportDemo.pdb
 C:\Work\GithubCopilot-Training\CsvImportDemo\obj\Debug\net8.0\CsvImportDemo.genruntimeconfig.cache
 C:\Work\GithubCopilot-Training\CsvImportDemo\obj\Debug\net8.0\ref\CsvImportDemo.dll
 C:\Work\GithubCopilot-Training\CsvImportDemo\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Work\GithubCopilot-Training\CsvImportDemo\obj\Debug\net8.0\CsvImportDemo.sourcelink.json

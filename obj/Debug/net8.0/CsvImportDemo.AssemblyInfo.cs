@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CsvImportDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbf3c0c7a49eced643106b4905180d589e65f15a")]
 [assembly: System.Reflection.AssemblyProductAttribute("CsvImportDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CsvImportDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
