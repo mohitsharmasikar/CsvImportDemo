@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qNavXQXlwxw=",
+  "dgSpecHash": "7KuXlut/hhg=",
   "success": true,
-  "projectFilePath": "C:\\Work\\GithubCopilot-Training\\CsvImportDemo\\CsvImportDemo.csproj",
+  "projectFilePath": "C:\\Work\\GithubCopilot-Training\\Checkout\\CsvImportDemo\\CsvImportDemo.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mohit.sharma2\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\mohit.sharma2\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512",

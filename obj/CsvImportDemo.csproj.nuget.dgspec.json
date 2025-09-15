@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Work\\GithubCopilot-Training\\CsvImportDemo\\CsvImportDemo.csproj": {}
+    "C:\\Work\\GithubCopilot-Training\\Checkout\\CsvImportDemo\\CsvImportDemo.csproj": {}
   },
   "projects": {
-    "C:\\Work\\GithubCopilot-Training\\CsvImportDemo\\CsvImportDemo.csproj": {
+    "C:\\Work\\GithubCopilot-Training\\Checkout\\CsvImportDemo\\CsvImportDemo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Work\\GithubCopilot-Training\\CsvImportDemo\\CsvImportDemo.csproj",
+        "projectUniqueName": "C:\\Work\\GithubCopilot-Training\\Checkout\\CsvImportDemo\\CsvImportDemo.csproj",
         "projectName": "CsvImportDemo",
-        "projectPath": "C:\\Work\\GithubCopilot-Training\\CsvImportDemo\\CsvImportDemo.csproj",
+        "projectPath": "C:\\Work\\GithubCopilot-Training\\Checkout\\CsvImportDemo\\CsvImportDemo.csproj",
         "packagesPath": "C:\\Users\\mohit.sharma2\\.nuget\\packages\\",
-        "outputPath": "C:\\Work\\GithubCopilot-Training\\CsvImportDemo\\obj\\",
+        "outputPath": "C:\\Work\\GithubCopilot-Training\\Checkout\\CsvImportDemo\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mohit.sharma2\\AppData\\Roaming\\NuGet\\NuGet.Config",
